@@ -1,0 +1,16 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large datasets / ZIP files
+*.zip
+*.pt
+
+# Microsoft Office temporary files
+~$*.docx
+~$*.doc
+
+# OS files
+.DS_Store
+Thumbs.db

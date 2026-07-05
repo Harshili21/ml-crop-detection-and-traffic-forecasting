@@ -1,0 +1,10 @@
+# Train and Val paths relative to this file
+path: ./dataset
+train: images/train
+val: images/val
+
+# Class definitions based on your classes.txt document
+nc: 2
+names:
+  0: crop
+  1: weed

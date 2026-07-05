@@ -1,0 +1,6 @@
+Validation Split Date: 2017-03-01
+Train samples: 36408
+Validation samples: 11712
+Validation RMSE: 8.5965
+Validation MAE: 5.8587
+Validation R2 Score: 0.8961
