@@ -110,3 +110,9 @@ python train_traffic.py
 
 ## 📊 Evaluation Reports
 The detailed weekly internship report highlighting progress, features, configurations, and result summaries is available as **[Harshili_Week-01.pdf](Harshili_Week-01.pdf)** in the root of the repository.
+
+---
+
+## 👥 Connect with Me
+- **LinkedIn**: [Harshili Patni](https://www.linkedin.com/in/harshili-patni)
+- **GitHub**: [Harshili21](https://github.com/Harshili21)
